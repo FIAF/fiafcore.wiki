@@ -1,1 +1,1 @@
-FIAFcore documentation and meeting notes.
+FIAFcore meeting notes.
