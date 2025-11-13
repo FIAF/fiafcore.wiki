@@ -1,4 +1,5 @@
 **Meetings**
+- [2025-11-13](https://github.com/FIAF/fiafcore/wiki/2025%E2%80%9011%E2%80%9013)
 - [2025-08-15](https://github.com/FIAF/fiafcore/wiki/2025%E2%80%9008%E2%80%9015)
 - [2025-07-03](https://github.com/FIAF/fiafcore/wiki/2025%E2%80%9007%E2%80%9003)
 - [2025-05-22](https://github.com/FIAF/fiafcore/wiki/2025%E2%80%9005%E2%80%9022)
